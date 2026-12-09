@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="bn">
 <head>
@@ -346,10 +347,50 @@
         <span>আমাদের পরিবেশ ↗</span>
       </button>
 
+    
+
+      
+    </div>
+  </div>
+</section>
+<!-- Admission & Monthly Fees Section Start -->
+<section id="nq-admission-section" aria-labelledby="nq-adm-heading">
+  <div class="nq-adm-container">
+    <div class="nq-adm-header">
+      <span class="nq-adm-badge">✦ ভর্তি ও মাসিক ফি তথ্য ✦</span>
+      <h2 id="nq-adm-heading" class="nq-adm-title">বিভাগভিত্তিক ভর্তি ও মাসিক ফি</h2>
+      <p class="nq-adm-subtitle">
+        কাঙ্ক্ষিত বিভাগের সময়সূচি ও ফি দেখুন এবং বিস্তারিত সুবিধা ও নিয়মাবলি জানতে <strong>“বিস্তারিত”</strong> বাটনে ক্লিক করুন।
+      </p>
+    </div>
+
+    <div id="nq-adm-cards-container" class="nq-adm-grid">
+      <!-- Cards will be rendered cleanly by JavaScript -->
     </div>
   </div>
 </section>
 
+<!-- Department Details Modal -->
+<div id="nq-admission-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="nq-modal-title">
+  <div class="nq-adm-modal">
+    <div class="nq-adm-modal-head">
+      <div>
+        <h3 id="nq-modal-title" class="nq-adm-modal-title">বিভাগের বিস্তারিত তথ্য</h3>
+        <p id="nq-modal-schedule" class="nq-adm-modal-sub"></p>
+      </div>
+      <button type="button" id="nq-modal-close" class="nq-adm-close-btn" aria-label="বন্ধ করুন">&times;</button>
+    </div>
+
+    <div id="nq-modal-body" class="nq-adm-modal-body">
+      <!-- Dynamic details injected by JavaScript -->
+    </div>
+
+    <div class="nq-adm-modal-foot">
+      <button type="button" id="nq-modal-done" class="nq-adm-done-btn">বন্ধ করুন</button>
+    </div>
+  </div>
+</div>
+<!-- Admission & Monthly Fees Section End -->
 <!-- ADMISSION -->
 <section class="admission" id="admission">
 
@@ -573,6 +614,9 @@
 
 <!-- JAVASCRIPT -->
 <script src="script.js"></script>
+
+</body>
+</html>
 
 </body>
 </html>
