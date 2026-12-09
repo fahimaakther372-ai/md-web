@@ -4,6 +4,11 @@
    RESPONSIVE WEBSITE CSS
 ================================= */
 
+/* =================================
+   NASHRUL QURAN INSTITUTE
+   RESPONSIVE WEBSITE CSS
+================================= */
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -1252,57 +1257,359 @@ button, input, textarea, select {
     bottom: 14px;
   }
 }
-
-/* PREMIUM ICON DESIGN */
-
-.fact-icon,
-.dept-icon,
-.contact-card > span {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #17634B;
-    background: #EAF3ED;
-    border: 1px solid rgba(23, 99, 75, 0.12);
-    transition: all 0.35s ease;
+/* Nashrul Quran Admission & Fees Section - Full-Width & Multi-Device Responsive */
+#nq-admission-section,
+#nq-admission-section *,
+#nq-admission-section *::before,
+#nq-admission-section *::after {
+  box-sizing: border-box !important;
+  word-break: normal !important;
+  overflow-wrap: break-word !important;
 }
 
-.fact-icon {
-    width: 55px;
-    height: 55px;
-    border-radius: 18px;
-    font-size: 23px;
+#nq-admission-section {
+  --nq-emerald-dark: #064e3b;
+  --nq-emerald: #047857;
+  --nq-emerald-light: #ecfdf5;
+  --nq-gold: #c59b27;
+  --nq-gold-soft: #fef9e7;
+  --nq-gold-border: #e6c86e;
+  --nq-ink: #111827;
+  --nq-muted: #4b5563;
+  --nq-surface: #ffffff;
+  --nq-bg: #f8faf9;
+  --nq-border: #d1e7dd;
+
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 100% !important;
+  float: none !important;
+  clear: both !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  background-color: var(--nq-bg);
+  color: var(--nq-ink);
+  padding: 56px 20px;
+  position: relative;
 }
 
-.dept-icon {
-    width: 68px;
-    height: 68px;
-    border-radius: 22px;
-    font-size: 28px;
-    margin-bottom: 20px;
+#nq-admission-section .nq-adm-container {
+  width: 100% !important;
+  max-width: 1280px !important;
+  margin: 0 auto !important;
+  padding: 0 12px;
 }
 
-.contact-card > span {
-    width: 58px;
-    height: 58px;
-    border-radius: 50%;
-    font-size: 23px;
-    margin-bottom: 15px;
+#nq-admission-section .nq-adm-header {
+  text-align: center;
+  width: 100% !important;
+  max-width: 820px !important;
+  margin: 0 auto 38px !important;
 }
 
-/* Hover Animation */
-
-.dept-card:hover .dept-icon,
-.contact-card:hover > span {
-    color: #fff;
-    background: #17634B;
-    transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(23, 99, 75, 0.2);
+#nq-admission-section .nq-adm-badge {
+  display: inline-block;
+  background-color: var(--nq-gold-soft);
+  color: #8a6608;
+  border: 1px solid var(--nq-gold-border);
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  white-space: nowrap;
 }
 
-.fact-icon:hover {
-    transform: scale(1.1);
-    background: #17634B;
-    color: #fff;
+#nq-admission-section .nq-adm-title {
+  margin: 0 0 10px;
+  font-size: clamp(24px, 3vw, 36px);
+  font-weight: 800;
+  color: var(--nq-emerald-dark);
+  line-height: 1.3;
 }
 
+#nq-admission-section .nq-adm-subtitle {
+  margin: 0;
+  font-size: clamp(14px, 1.4vw, 16px);
+  color: var(--nq-muted);
+  line-height: 1.65;
+}
+
+/* বড় স্ক্রিনে (PC/Laptop) ২ কলাম, ট্যাবলেটে ২ কলাম, ফোনে ১ কলাম */
+#nq-admission-section .nq-adm-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 24px !important;
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+/* ফোন ও ছোট স্ক্রিনের জন্য অটোমেটিক রেসপন্সিভ */
+@media (max-width: 767px) {
+  #nq-admission-section {
+    padding: 36px 12px !important;
+  }
+  #nq-admission-section .nq-adm-container {
+    padding: 0 4px !important;
+  }
+  #nq-admission-section .nq-adm-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+  #nq-admission-section .nq-adm-card {
+    padding: 20px 16px !important;
+  }
+}
+
+#nq-admission-section .nq-adm-card {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  background: var(--nq-surface);
+  border: 1.5px solid var(--nq-border);
+  border-top: 5px solid var(--nq-emerald);
+  border-radius: 16px;
+  padding: 24px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 8px 24px rgba(6, 78, 59, 0.06);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+#nq-admission-section .nq-adm-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(6, 78, 59, 0.12);
+  border-top-color: var(--nq-gold);
+}
+
+#nq-admission-section .nq-adm-card-tag {
+  display: inline-block;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--nq-emerald);
+  background: var(--nq-emerald-light);
+  padding: 4px 12px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  white-space: nowrap;
+}
+
+#nq-admission-section .nq-adm-dept-name {
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--nq-emerald-dark);
+  line-height: 1.35;
+}
+
+#nq-admission-section .nq-adm-schedule {
+  font-size: 14px;
+  color: var(--nq-muted);
+  margin: 0 0 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px dashed #cbd5e1;
+  line-height: 1.55;
+}
+
+#nq-admission-section .nq-adm-fees {
+  background: #f9fbfa;
+  border: 1px solid #e2ece7;
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin-bottom: 18px;
+}
+
+#nq-admission-section .nq-adm-fee-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 7px 0;
+  font-size: 14.5px;
+}
+
+#nq-admission-section .nq-adm-fee-row + .nq-adm-fee-row {
+  border-top: 1px solid #e5e7eb;
+}
+
+#nq-admission-section .nq-adm-fee-label {
+  color: var(--nq-muted);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+#nq-admission-section .nq-adm-fee-val {
+  color: var(--nq-emerald-dark);
+  font-weight: 800;
+  font-size: 15.5px;
+  white-space: nowrap;
+}
+
+#nq-admission-section .nq-adm-btn {
+  width: 100%;
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffffff;
+  background: linear-gradient(135deg, var(--nq-emerald-dark), var(--nq-emerald));
+  box-shadow: 0 4px 12px rgba(4, 120, 87, 0.22);
+  transition: opacity 0.2s ease, transform 0.15s ease;
+}
+
+#nq-admission-section .nq-adm-btn:hover {
+  opacity: 0.94;
+}
+
+/* Modal Styles */
+#nq-admission-modal-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 25, 20, 0.65);
+  backdrop-filter: blur(3px);
+  z-index: 99999;
+  padding: 16px;
+  overflow-y: auto;
+  align-items: center;
+  justify-content: center;
+}
+
+#nq-admission-modal-overlay.is-open {
+  display: flex;
+}
+
+#nq-admission-modal-overlay .nq-adm-modal {
+  background: #ffffff;
+  width: 100%;
+  max-width: 560px;
+  border-radius: 18px;
+  border-top: 6px solid var(--nq-gold);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+  overflow: hidden;
+}
+
+#nq-admission-modal-overlay .nq-adm-modal-head {
+  background: linear-gradient(135deg, #064e3b, #065f46);
+  color: #ffffff;
+  padding: 20px 24px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+#nq-admission-modal-overlay .nq-adm-modal-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+#nq-admission-modal-overlay .nq-adm-modal-sub {
+  margin: 4px 0 0;
+  font-size: 13.5px;
+  color: #fde68a;
+  font-weight: 600;
+}
+
+#nq-admission-modal-overlay .nq-adm-close-btn {
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#nq-admission-modal-overlay .nq-adm-close-btn:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+#nq-admission-modal-overlay .nq-adm-modal-body {
+  padding: 22px 24px;
+  max-height: 75vh;
+  overflow-y: auto;
+}
+
+#nq-admission-modal-overlay .nq-adm-summary-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 18px;
+}
+
+#nq-admission-modal-overlay .nq-adm-summary-item span {
+  display: block;
+  font-size: 12px;
+  color: #4b5563;
+  font-weight: 600;
+}
+
+#nq-admission-modal-overlay .nq-adm-summary-item strong {
+  font-size: 16px;
+  color: #064e3b;
+  font-weight: 800;
+}
+
+#nq-admission-modal-overlay .nq-adm-detail-block {
+  margin-bottom: 16px;
+}
+
+#nq-admission-modal-overlay .nq-adm-detail-block h4 {
+  margin: 0 0 8px;
+  font-size: 15px;
+  font-weight: 800;
+  color: #064e3b;
+}
+
+#nq-admission-modal-overlay .nq-adm-detail-list {
+  margin: 0;
+  padding-left: 18px;
+  color: #374151;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+#nq-admission-modal-overlay .nq-adm-scholarship-box {
+  background: #fef9e7;
+  border: 1px solid #e6c86e;
+  border-left: 4px solid #c59b27;
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 13.5px;
+  color: #5c4304;
+  line-height: 1.6;
+}
+
+#nq-admission-modal-overlay .nq-adm-modal-foot {
+  padding: 14px 24px 20px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+#nq-admission-modal-overlay .nq-adm-done-btn {
+  background: #064e3b;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
